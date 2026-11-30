@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Your Name VR</title>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
+</head>
+<!-- Main body of the website goes below -->
+<body>
+<a-scene>
+    <a-entity environment="preset: starry; dressingAmount: 100; grid: 'none'; ground: spikes; dressingAmount: 500; playArea: 0.5; fog: 1; shadow: true; lighting: distant;"></a-entity>
+<!-- 3D Object from Tinkercad -->
+    <a-obj-model id="3dModel1" src="images/tinker.obj" mtl="images/obj.mtl" position="0 0 0" rotation="-90 0 0" scale="0.25 0.25 0.25"></a-obj-model>
+<!-- Movement -->
+<!-- Camera + Controllers Rig -->
+<a-entity id="rig">
+  <!-- Headset view (camera) -->
+  <a-camera position="0 1.6 0"></a-camera>
+
+  <!-- Left hand laser pointer -->
+  <a-entity laser-controls="hand: left"></a-entity>
+
+  <!-- Right hand with thumbstick movement -->
+  <a-entity oculus-touch-controls="hand: right" oculus-thumbstick-controls></a-entity>
+</a-entity>
+</a-scene>
+    <script src="https://gftruj.github.io/webzamples/aframe/controls/oculus-thumbstick-controls.js"></script>
+
+
+
+
+</body>
+</html>
+
